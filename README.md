@@ -1,8 +1,8 @@
 
 
 <div align="center">
-  <h1>🌡️ ESP32 DHT22 OLED Display</h1>
-  <p><i>Real-time temperature & humidity monitoring on an OLED screen</i></p>
+  <h1>🌡️ ESP32 DHT22 OLED Display  + Web Server</h1>
+  <p><i>Real-time temperature & humidity monitoring on an OLED screen and via browser</i></p>
   
   <br />
   
@@ -15,13 +15,14 @@
   </div>
 </div>
 
-An **ESP32-based IoT project** that reads **temperature** 🌡️ and **humidity** 💧 from a **DHT22 sensor** and displays them in real-time on a crisp **0.96" OLED display** 📺.
+An **ESP32-based IoT project** that reads **temperature** 🌡️ and **humidity** 💧 from a **DHT22 sensor**, displays them in real-time on a **0.96" OLED display** 📺, and hosts a **responsive web server** 🛜 to view live data in any browser.
 
 ---
 
 ## ✨ Features
 - 📊 Real-time temperature & humidity readings.
 - 🖥️ OLED display with clear text output.
+- 🌐 Live web dashboard accessible on LAN.
 - ⚡ Fast and accurate DHT22 sensor.
 - 🔌 Simple wiring and lightweight code.
 
@@ -58,15 +59,18 @@ An **ESP32-based IoT project** that reads **temperature** 🌡️ and **humidity
    - ***Adafruit SSD1306***
    - ***Adafruit GFX Library***
    - ***DHT Sensor Library***
+   - ***ESPAsyncWebServer*** (if using async web server)
+   - ***AsyncTCP***
 
 3. **Upload to ESP32 using Arduino IDE or PlatformIO**  
 
 ---
 ## 📷 Demo
-  - ***Wokwi Demo*** = https://wokwi.com/projects/439332029392918529
+  - ***Wokwi Demo*** = https://wokwi.com/projects/439347109000043521
 ## <div><img src="s1.jpg" alt="Screenshot" /></div>
 ## <div><img src="s3.jpg" alt="Screenshot" /></div>
 ## <div><img src="s2.jpg" alt="Screenshot" /></div>
+## <div><img src="webpage.png" alt="Screenshot" /></div>
 
 ---
 
@@ -76,4 +80,9 @@ An **ESP32-based IoT project** that reads **temperature** 🌡️ and **humidity
 
 ---
 
-💡 Tip: You can expand this project by adding Wi-Fi logging, SD card storage, or IoT cloud integration.
+## 💡 Next Steps / Tips
+
+- Add SD card logging for long-term data storage.
+- Use dynamic background colors based on temperature thresholds.
+- Push data to cloud IoT platforms for remote monitoring.
+- Add graph plotting using Chart.js or Plotly.js for historical trends.
